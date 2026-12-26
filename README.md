@@ -1,5 +1,7 @@
 # IT Support Lab — Interactive Help Desk Simulation Platform
 
+**Live App (GitHub Pages):** https://gairepawan.github.io/it-support-lab/
+
 An interactive enterprise IT Help Desk & Desktop Support simulation platform set inside **Meridian Corp** (`meridiancorp.local`), where learners troubleshoot real-world incidents as an L1/L2 IT Support Technician.
 
 > **Safety Notice:** All Windows Command Prompt, Active Directory, Microsoft 365, Network, and Remote Desktop environments are **100% simulated in-browser state machines**. No commands are ever executed on your host computer.

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Support Lab — Meridian Corp Help Desk Simulator</title>
+  <meta name="description" content="Interactive enterprise IT Help Desk and Desktop Support simulation platform featuring 25 scenarios, Command Prompt, Active Directory, Windows Settings, Microsoft 365, Network Lab, and Remote Support simulators." />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <script>if (window.tailwind) window.tailwind.config = { darkMode: 'class' };</script>
+  <style>
+    .it-theme-light {
+      --background: #f1f5f9;
+      --card: #ffffff;
+      --sidebar: #f8fafc;
+      --sidebar-hover: #e2e8f0;
+      --border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #64748b;
+      --primary: #2563eb;
+    }
+    .it-theme-dark {
+      --background: #0b1120;
+      --card: #111827;
+      --sidebar: #0f172a;
+      --sidebar-hover: #1e293b;
+      --border: #1e293b;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --primary: #3b82f6;
+    }
+    body { margin: 0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.35); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.55); }
+  </style>
+</head>
+<body>
+  <div id="app-root" class="it-theme-light"></div>
+  <script src="./engine/data.js"></script>
+  <script src="./engine/core.js"></script>
+  <script src="./app/ui.js"></script>
+</body>
+</html>
